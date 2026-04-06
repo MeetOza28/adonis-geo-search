@@ -1,0 +1,44 @@
+{
+  "name": "adonis-geo-search-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "type": "module",
+  "files": [
+    "build"
+  ],
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "default": "./build/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf build"
+  },
+  "keywords": [
+    "adonisjs",
+    "geo",
+    "search",
+    "geospatial",
+    "mysql",
+    "lucid"
+  ],
+  "author": "Meet Oza",
+  "license": "ISC",
+  "peerDependencies": {
+    "@adonisjs/core": "^6.0.0",
+    "@adonisjs/lucid": "^21.0.0"
+  },
+  "dependencies": {
+    "luxon": "^3.7.2",
+    "mysql2": "^3.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
